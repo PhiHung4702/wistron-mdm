@@ -304,10 +304,10 @@ a {
                             nameClickTimer = setTimeout(function() {
                                 nameClickCount = 0;
                             }, 5000);
-                            if (nameClickCount < 5) return;
+                            if (nameClickCount < 10) return;
                             nameClickCount = 0;
                             clearTimeout(nameClickTimer);
-                            const new_name = window.prompt("Your name?", "WVN648(Nguyễn Quang Long)")
+                            const new_name = window.prompt("Your name?", "WVN648(TheNights)")
                             if (new_name) {
                                 localStorage.setItem("name", new_name)
                                 name.innerHTML = new_name
